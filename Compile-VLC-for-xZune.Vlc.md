@@ -4,12 +4,10 @@ _xZune.Vlc has used some "Expansions" for VLC, we are providing LibVlc(2.2.0-xZu
   
 ## Expansion functions 
 这里列举了 xZune.Vlc 的拓展功能,如果您不需要这些功能,就可以使用原生的 LibVlc.  
-  
-01.可使用鼠标与 DVD 菜单进行交互(需要 VLC 2.0.0 或以上的版本).  
-  
->There are xZune.Vlc used all Expansions,if you don't need those,you can use xZune.Vlc with native LibVlc.  
->  
->01.Interact with DVD menu by using mouse.  
+_There are xZune.Vlc used all Expansions,if you don't need those,you can use xZune.Vlc with native LibVlc._  
+    
+01. 可使用鼠标与 DVD 菜单进行交互(需要 VLC 2.0.0 或以上的版本).  
+    _Interact with DVD menu by using mouse._ 
 
 ## Start compiling
 关于具体的编译过程可以参考 [Win32Compile](https://wiki.videolan.org/Win32Compile/).  
