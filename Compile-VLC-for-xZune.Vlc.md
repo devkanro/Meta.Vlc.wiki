@@ -1,4 +1,3 @@
-# Compile VLC for xZune.Vlc
 xZune.Vlc 使用了某些 VLC 的拓展功能,我们目前提供 LibVlc(2.2.0-xZune) 32bit 版本.如果您需要在更低或者更高的 VLC 版本上使用 xZune.Vlc,您可能需要自己编译 VLC for xZune.Vlc,以保证 xZune.Vlc 拓展功能可用.  
   
 _xZune.Vlc has used some "Expansions" for VLC, we are providing LibVlc(2.2.0-xZune) 32bit version now.But you want to use xZune.Vlc with later or lower version,you could need compile VLC for xZune.Vlc by yourself,to ensure that the expansions are available._  
@@ -40,7 +39,7 @@ _xZune.Vlc used the DEV string to distinguish Expansions of xZune.Vlc,first you 
 >03.修改 "VERSION_DEV=" 为 "VERSION_DEV=xZune"  
 >_03.Change "VERSION_DEV=" to "VERSION_DEV=xZune"_  
 >  
->04.保存更改
+>04.保存更改  
 >_04.Save changes_  
   
 **04.修改 VLC 源代码** 
